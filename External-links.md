@@ -5,3 +5,6 @@
 
 # STM32F030K6T6 chip
 * [Evaluation board for STM32 F0 series](https://www.st.com/content/ccc/resource/technical/document/user_manual/63/18/cb/de/57/a6/45/17/DM00104135.pdf/files/DM00104135.pdf/jcr:content/translations/en.DM00104135.pdf), other: [link](https://www.st.com/content/ccc/resource/technical/document/user_manual/30/ae/6e/54/d3/b6/46/17/DM00050135.pdf/files/DM00050135.pdf/jcr:content/translations/en.DM00050135.pdf)
+
+# LRC DDS filter
+* [sample filter implementation](https://www.analog.com/en/design-center/reference-designs/circuits-from-the-lab/cn0304.html#rd-description)
