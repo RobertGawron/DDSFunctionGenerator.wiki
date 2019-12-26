@@ -2,7 +2,7 @@
 1. Install Ubuntu for Windows
 2. Install CubeMX
 
-```sudo apt-get install gcc-arm-none-eabi binutils-arm-none-eabi```
+```sudo apt-get install gcc-arm-none-eabi binutils-arm-none-eabi gforth```
 
 
 ### Setup for generating KiCad footprints and 3D printed parts
