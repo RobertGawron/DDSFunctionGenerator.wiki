@@ -11,3 +11,6 @@
 
 # Forth
 * [Forth tutoril for begginers](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Tutorial.html)
+
+# SCPI
+* [SCPI standard](http://www.ivifoundation.org/docs/SCPI-99.PDF)
