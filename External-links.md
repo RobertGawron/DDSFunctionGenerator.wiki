@@ -10,8 +10,12 @@
 * [sample filter implementation](https://www.analog.com/en/design-center/reference-designs/circuits-from-the-lab/cn0304.html#rd-description)
 
 # Forth
+## Tutorials
 * [Forth tutoril for begginers](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Tutorial.html)
 * [Another good Forth tutorial](https://thebeez.home.xs4all.nl/ForthPrimer/Forth_primer.html#toc-Section-2.16)
+## Interpreters
+* [libforth](https://github.com/howerj/libforth)
+* [embed](https://github.com/howerj/embed)
 
 # SCPI
 * [SCPI standard](http://www.ivifoundation.org/docs/SCPI-99.PDF)
