@@ -11,7 +11,7 @@
 
 # Forth
 ## Tutorials
-* [Forth tutoril for begginers](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Tutorial.html)
+* [Forth tutorial for beginners](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Tutorial.html)
 * [Another good Forth tutorial](https://thebeez.home.xs4all.nl/ForthPrimer/Forth_primer.html#toc-Section-2.16)
 ## Interpreters
 * [libforth](https://github.com/howerj/libforth)
